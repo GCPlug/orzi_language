@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "odai": {
+      "source": "orziz/odai",
+      "commit": "270380243df2167712ac545993b294cb1aff1ce0",
+      "sourceType": "github",
+      "skillPath": "skills/odai/SKILL.md",
+      "computedHash": "203170ed5984942b7552336fab84309d754485cb7faec448a56c0d006f533acc"
+    }
+  }
+}
